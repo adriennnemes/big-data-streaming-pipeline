@@ -1,9 +1,5 @@
 # Big Data Streaming Pipeline
 
-> **Note**
->
-> This repository contains a two-person team project developed as part of the Big Data Technologies course in the MSc Informatics program at FH Wiener Neustadt.
-
 ## Project Overview
 
 This project implements an end-to-end cloud-native streaming pipeline for near real-time data processing using Apache Spark Structured Streaming, Confluent Kafka, Google BigQuery, Docker and Terraform.
