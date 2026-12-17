@@ -43,7 +43,7 @@ def download_city_polygon(city, spec, cache_dir):
     }
     
     headers = {
-        "User-Agent": "fhwn-student/bigdata_project/1.0 (contact: 120323@fhwn.ac.at)"
+        "User-Agent": "fhwn-student/bigdata_project/1.0"
     }
     
     r = requests.get(NOMINATIM_URL, params=params, headers=headers, timeout=(5, 30))
