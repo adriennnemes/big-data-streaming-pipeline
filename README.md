@@ -2,6 +2,8 @@
 
 ## Project Overview
 
+This was a university project developed in a team of two.
+
 This project implements an end-to-end cloud-native streaming pipeline for near real-time data processing using Apache Spark Structured Streaming, Confluent Kafka, Google BigQuery, Docker and Terraform.
 
 Using the MovieLens dataset as an event source, the system continuously ingests, processes and aggregates streaming events. The processed results are stored in Google BigQuery and made available through a REST API.
