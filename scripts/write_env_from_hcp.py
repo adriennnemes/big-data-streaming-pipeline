@@ -42,7 +42,7 @@ def main():
 
     session = requests.Session()
     session.headers.update({
-        "Authorization": f"Bearer {token}",                 # required :contentReference[oaicite:4]{index=4}
+        "Authorization": f"Bearer {token}",                 # required 
         "Content-Type": "application/vnd.api+json",
     })
 
@@ -69,7 +69,7 @@ def main():
         sensitive = item["attributes"]["sensitive"]
         value = item["attributes"].get("value")
 
-        # Sensitive outputs are null here -> fetch via state-version-outputs :contentReference[oaicite:5]{index=5}
+        # Sensitive outputs are null here -> fetch via state-version-outputs 
         if sensitive and value is None:
             out_id = item["id"]
             show_url = f"{host}/api/v2/state-version-outputs/{out_id}"
